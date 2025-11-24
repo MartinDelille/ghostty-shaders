@@ -2,7 +2,7 @@
 const bool transparent = false;
 
 // terminal contents luminance threshold to be considered background (0.0 to 1.0)
-const float threshold = 0.15;
+const float threshold = 0.25;
 
 // divisions of grid
 const float repeats = 30.;
